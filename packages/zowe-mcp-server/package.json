@@ -1,12 +1,12 @@
 {
-  "name": "zowe-mcp-server",
+  "name": "@iflow-mcp/zowe-zowe-mcp-server",
   "version": "0.8.0-dev",
   "description": "Zowe MCP Server - Model Context Protocol server providing tools for z/OS",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "zowe-mcp-server": "dist/index.js"
+    "iflow-mcp-zowe-zowe-mcp-server": "dist/index.js"
   },
   "files": [
     "dist/"
@@ -39,8 +39,7 @@
     "hardstop-patterns": "^1.0.0",
     "lru-cache": "^11.2.6",
     "yargs": "^17.7.2",
-    "zod": "^3.25.0",
-    "zowe-native-proto-sdk": "file:../../sdk-pr/zowe-native-proto-sdk-0.3.0.tgz"
+    "zod": "^3.25.0"
   },
   "devDependencies": {
     "@types/express": "^5.0.0",

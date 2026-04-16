@@ -1,9 +1,1 @@
-{
-  "extends": "../../tsconfig.base.json",
-  "compilerOptions": {
-    "outDir": "dist",
-    "rootDir": "src",
-    "noEmit": false
-  },
-  "include": ["src/**/*"]
-}
+{"extends": "../../tsconfig.base.json", "compilerOptions": {"outDir": "dist", "rootDir": "src", "noEmit": false, "skipLibCheck": true}, "include": ["src/**/*"], "exclude": ["src/zos/native/**/*", "src/scripts/**/*"]}
